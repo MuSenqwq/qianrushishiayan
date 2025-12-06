@@ -1,0 +1,10 @@
+.\delay.o: delay\delay.c
+.\delay.o: delay\delay.h
+.\delay.o: .\System\stm32f10x.h
+.\delay.o: .\System\core_cm3.h
+.\delay.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+.\delay.o: .\System\system_stm32f10x.h
+.\delay.o: .\Lib\inc\stm32f10x_conf.h
+.\delay.o: .\Lib\inc\stm32f10x_gpio.h
+.\delay.o: .\System\stm32f10x.h
+.\delay.o: .\Lib\inc\stm32f10x_rcc.h

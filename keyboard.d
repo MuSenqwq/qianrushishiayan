@@ -1,0 +1,12 @@
+.\keyboard.o: keyboard\keyboard.c
+.\keyboard.o: keyboard\keyboard.h
+.\keyboard.o: .\System\stm32f10x.h
+.\keyboard.o: .\System\core_cm3.h
+.\keyboard.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+.\keyboard.o: .\System\system_stm32f10x.h
+.\keyboard.o: .\Lib\inc\stm32f10x_conf.h
+.\keyboard.o: .\Lib\inc\stm32f10x_gpio.h
+.\keyboard.o: .\System\stm32f10x.h
+.\keyboard.o: .\Lib\inc\stm32f10x_rcc.h
+.\keyboard.o: .\delay\delay.h
+.\keyboard.o: C:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h

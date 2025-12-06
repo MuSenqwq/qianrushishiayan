@@ -1,0 +1,47 @@
+Dependencies for Project 'LY-STM32', Target 'LY-STM32': (DO NOT MODIFY !)
+F (.\ASM\startup_stm32f10x_hd.s)(0x4D783CDE)(--cpu Cortex-M3 -g --apcs=interwork -I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include--pd "__UVISION_VERSION SETA 514" --pd "STM32F10X_HD SETA 1"--list .\startup_stm32f10x_hd.lst --xref -o .\startup_stm32f10x_hd.o --depend .\startup_stm32f10x_hd.d)
+F (.\USR\main.c)(0x517F8348)(-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR-I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o .\main.o --omf_browse .\main.crf --depend .\main.d)
+I (USR\pbdata.h)(0x517F82F7)
+I (.\System\stm32f10x.h)(0x4E2FBA56)
+I (.\System\core_cm3.h)(0x4D523B58)
+I (C:\Program Files\ARM\ADSv1_2\INCLUDE\stdint.h)(0x3BEB19E6)
+I (.\System\system_stm32f10x.h)(0x4D783CAA)
+I (.\Lib\inc\stm32f10x_conf.h)(0x49D96952)
+I (.\Lib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (.\Lib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+F (.\USR\pbdata.c)(0x517F82F7)(-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR-I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o .\pbdata.o --omf_browse .\pbdata.crf --depend .\pbdata.d)
+I (USR\pbdata.h)(0x517F82F7)
+I (.\System\stm32f10x.h)(0x4E2FBA56)
+I (.\System\core_cm3.h)(0x4D523B58)
+I (C:\Program Files\ARM\ADSv1_2\INCLUDE\stdint.h)(0x3BEB19E6)
+I (.\System\system_stm32f10x.h)(0x4D783CAA)
+I (.\Lib\inc\stm32f10x_conf.h)(0x49D96952)
+I (.\Lib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (.\Lib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+F (.\Lib\SRC\stm32f10x_gpio.c)(0x50FCF829)(-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR-I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o .\stm32f10x_gpio.o --omf_browse .\stm32f10x_gpio.crf --depend .\stm32f10x_gpio.d)
+I (.\Lib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (.\System\stm32f10x.h)(0x4E2FBA56)
+I (.\System\core_cm3.h)(0x4D523B58)
+I (C:\Program Files\ARM\ADSv1_2\INCLUDE\stdint.h)(0x3BEB19E6)
+I (.\System\system_stm32f10x.h)(0x4D783CAA)
+I (.\Lib\inc\stm32f10x_conf.h)(0x49D96952)
+I (.\Lib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+F (.\Lib\SRC\stm32f10x_rcc.c)(0x4D783BB4)(-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR-I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o .\stm32f10x_rcc.o --omf_browse .\stm32f10x_rcc.crf --depend .\stm32f10x_rcc.d)
+I (.\Lib\inc\stm32f10x_rcc.h)(0x4D783BB4)
+I (.\System\stm32f10x.h)(0x4E2FBA56)
+I (.\System\core_cm3.h)(0x4D523B58)
+I (C:\Program Files\ARM\ADSv1_2\INCLUDE\stdint.h)(0x3BEB19E6)
+I (.\System\system_stm32f10x.h)(0x4D783CAA)
+I (.\Lib\inc\stm32f10x_conf.h)(0x49D96952)
+I (.\Lib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+F (.\System\core_cm3.c)(0x4C0C587E)(-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR-I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o .\core_cm3.o --omf_browse .\core_cm3.crf --depend .\core_cm3.d)
+I (C:\Program Files\ARM\ADSv1_2\INCLUDE\stdint.h)(0x3BEB19E6)
+F (.\System\system_stm32f10x.c)(0x516FC417)(-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR-I "G:\kqc\05.(众拳)大黄蜂STM32F103VET6开发板 (MINI和精英版)\(B盘)基础篇视频教程\大黄蜂(MINI和精英版)(B盘)\基础篇 04. 安装STM32开发环境和创建一个新的工程\程序\4.STM32工程模板\RTE"-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include-I C:\Keil_v5\ARM\CMSIS\Include-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD-o .\system_stm32f10x.o --omf_browse .\system_stm32f10x.crf --depend .\system_stm32f10x.d)
+I (System\stm32f10x.h)(0x4E2FBA56)
+I (System\core_cm3.h)(0x4D523B58)
+I (C:\Program Files\ARM\ADSv1_2\INCLUDE\stdint.h)(0x3BEB19E6)
+I (System\system_stm32f10x.h)(0x4D783CAA)
+I (.\Lib\inc\stm32f10x_conf.h)(0x49D96952)
+I (.\Lib\inc\stm32f10x_gpio.h)(0x4D783BB4)
+I (.\System\stm32f10x.h)(0x4E2FBA56)
+I (.\Lib\inc\stm32f10x_rcc.h)(0x4D783BB4)

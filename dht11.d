@@ -1,0 +1,12 @@
+.\dht11.o: DHT11\dht11.c
+.\dht11.o: DHT11\DHT11.h
+.\dht11.o: .\System\stm32f10x.h
+.\dht11.o: .\System\core_cm3.h
+.\dht11.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+.\dht11.o: .\System\system_stm32f10x.h
+.\dht11.o: .\Lib\inc\stm32f10x_conf.h
+.\dht11.o: .\Lib\inc\stm32f10x_gpio.h
+.\dht11.o: .\System\stm32f10x.h
+.\dht11.o: .\Lib\inc\stm32f10x_rcc.h
+.\dht11.o: .\delay\delay.h
+.\dht11.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdio.h

@@ -1,0 +1,11 @@
+.\oled.o: OLED\oled.c
+.\oled.o: OLED\oled.h
+.\oled.o: .\System\stm32f10x.h
+.\oled.o: .\System\core_cm3.h
+.\oled.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+.\oled.o: .\System\system_stm32f10x.h
+.\oled.o: .\Lib\inc\stm32f10x_conf.h
+.\oled.o: .\Lib\inc\stm32f10x_gpio.h
+.\oled.o: .\System\stm32f10x.h
+.\oled.o: .\Lib\inc\stm32f10x_rcc.h
+.\oled.o: OLED\delay.h

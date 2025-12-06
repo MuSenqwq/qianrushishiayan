@@ -1,0 +1,14 @@
+.\rtc_init.o: RTC_init\RTC_init.c
+.\rtc_init.o: RTC_init\RTC_init.h
+.\rtc_init.o: .\Lib\inc\stm32f10x_rtc.h
+.\rtc_init.o: .\System\stm32f10x.h
+.\rtc_init.o: .\System\core_cm3.h
+.\rtc_init.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+.\rtc_init.o: .\System\system_stm32f10x.h
+.\rtc_init.o: .\Lib\inc\stm32f10x_conf.h
+.\rtc_init.o: .\Lib\inc\stm32f10x_gpio.h
+.\rtc_init.o: .\System\stm32f10x.h
+.\rtc_init.o: .\Lib\inc\stm32f10x_rcc.h
+.\rtc_init.o: .\Lib\inc\stm32f10x_bkp.h
+.\rtc_init.o: .\Lib\inc\stm32f10x_pwr.h
+.\rtc_init.o: .\Lib\inc\misc.h

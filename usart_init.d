@@ -1,0 +1,12 @@
+.\usart_init.o: USART_init\USART_init.c
+.\usart_init.o: USART_init\USART_init.h
+.\usart_init.o: .\System\stm32f10x.h
+.\usart_init.o: .\System\core_cm3.h
+.\usart_init.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+.\usart_init.o: .\System\system_stm32f10x.h
+.\usart_init.o: .\Lib\inc\stm32f10x_conf.h
+.\usart_init.o: .\Lib\inc\stm32f10x_gpio.h
+.\usart_init.o: .\System\stm32f10x.h
+.\usart_init.o: .\Lib\inc\stm32f10x_rcc.h
+.\usart_init.o: .\Lib\inc\misc.h
+.\usart_init.o: .\Lib\inc\stm32f10x_usart.h

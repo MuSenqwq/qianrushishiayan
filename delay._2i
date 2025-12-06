@@ -1,0 +1,6 @@
+-c --cpu Cortex-M3 -g -O0 --apcs=interwork -I.\Lib\inc -I.\System -I.\USR -I.\stm32f10x_it -I.\USART_init -I.\keyboard -I.\delay
+-I "G:\kqc\STM32实验箱\设计文档\教程编写\示例程序\例5.3 矩阵键盘\RTE"
+-I C:\Keil_v5\ARM\PACK\Keil\STM32F1xx_DFP\1.0.5\Device\Include
+-I C:\Keil_v5\ARM\CMSIS\Include
+-D__UVISION_VERSION="514" -DSTM32F10X_HD -DUSE_STDPERIPH_DRIVER -DSTM32F10X_HD
+-o .\delay.o --omf_browse .\delay.crf --depend .\delay.d --feedback ".\LY-STM32.fed" "delay\delay.c"

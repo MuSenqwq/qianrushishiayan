@@ -1,0 +1,12 @@
+.\time_init.o: Time_init\Time_init.c
+.\time_init.o: Time_init\Time_init.h
+.\time_init.o: .\System\stm32f10x.h
+.\time_init.o: .\System\core_cm3.h
+.\time_init.o: C:\Keil_MDK\ARM\ARMCC\Bin\..\include\stdint.h
+.\time_init.o: .\System\system_stm32f10x.h
+.\time_init.o: .\Lib\inc\stm32f10x_conf.h
+.\time_init.o: .\Lib\inc\stm32f10x_gpio.h
+.\time_init.o: .\System\stm32f10x.h
+.\time_init.o: .\Lib\inc\stm32f10x_rcc.h
+.\time_init.o: .\Lib\inc\stm32f10x_tim.h
+.\time_init.o: .\Lib\inc\misc.h
